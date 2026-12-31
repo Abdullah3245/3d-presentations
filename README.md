@@ -58,7 +58,7 @@ Your own colours, logo, fonts, charts, diagrams, tables, photos and speaker note
 
 PowerPoint can't run live 3D like this, so every move is filmed and placed on its slide as a video that starts by itself. Each film opens on exactly the picture the slide before ended on, so it plays like one take. Claude asks how sharp those videos should be: Standard (1280 × 720) for a laptop or email, Full HD (1920 × 1080) for a projector or a TV, or 4K for a very large screen. Filming a fifteen-slide deck in Standard takes 10 to 25 minutes on a computer without a graphics card, Full HD about twice that, and 4K one to three hours. The headings, lists, tables and labels in front are ordinary PowerPoint text you can edit. Speaker notes and fonts are inside the file. The 3D words, charts and drawings are part of the film: ask Claude to change those.
 
-Try it: download [The night library.pptx](https://github.com/Abdullah3245/3d-presentations/raw/main/examples/The%20night%20library.pptx), open it in PowerPoint and start the slide show.
+Try it: download [The night library.pptx](https://github.com/Abdullah3245/3d-presentations/raw/main/examples/The%20night%20library.pptx) (six slides in Full HD, 8 MB), open it in PowerPoint and start the slide show.
 
 The browser version is live 3D in one HTML file and works with no internet. To try one, open [The night library.html](examples/The%20night%20library.html), press the download button above the code, and open the file you get.
 
