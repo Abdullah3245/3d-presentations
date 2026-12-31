@@ -1,0 +1,7 @@
+{
+  "name": "3d-presentations",
+  "description": "Animated 3D presentations in fourteen styles, as a PowerPoint file and as a page for the browser",
+  "version": "1.0.0",
+  "author": { "name": "Abdullah Goher" },
+  "license": "MIT"
+}

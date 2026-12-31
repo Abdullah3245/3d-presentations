@@ -1,0 +1,12 @@
+{
+  "name": "abdullah-3d",
+  "description": "3D presentations: animated decks for PowerPoint and the browser",
+  "owner": { "name": "Abdullah Goher" },
+  "plugins": [
+    {
+      "name": "3d-presentations",
+      "source": "./",
+      "description": "Animated 3D presentations in fourteen styles, as a PowerPoint file and as a page for the browser"
+    }
+  ]
+}
